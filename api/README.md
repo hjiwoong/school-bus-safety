@@ -4,7 +4,7 @@
 
 사진은 별도 카메라 없이 운전석·조수석 헤드레스트에 단 거치대의 기사 휴대폰으로 찍습니다. 운행 중에는 거치만 하고, 탑승 완료와 종점 하차 때만 촬영합니다.
 
-- 앱(기사 / 학부모): [hjiwoong/final_project_app](https://github.com/hjiwoong/final_project_app) (Flutter)
+- 앱(기사 / 학부모): [`app/`](../app/) (Flutter)
 - 관리자 웹: 이 서버의 `/admin/` (정적 파일 `web/`)
 - API 문서: 서버 실행 후 `/docs` (Swagger)
 - 배포 주소: https://afoot-handrail-pod.ngrok-free.dev (관리자 웹 `https://afoot-handrail-pod.ngrok-free.dev/admin/`, API 문서 `https://afoot-handrail-pod.ngrok-free.dev/docs`)
